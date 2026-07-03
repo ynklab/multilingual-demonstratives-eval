@@ -1,0 +1,11 @@
+services:
+  lvlm-dem-dev:
+    platform: linux/amd64
+    build: .
+    image: my-b-thesis-env
+    container_name: lvlm-dem-container
+    volumes:
+      - .:/app
+    tty: true
+    stdin_open: true
+    working_dir: /app
